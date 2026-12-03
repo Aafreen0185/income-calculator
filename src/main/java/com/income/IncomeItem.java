@@ -7,4 +7,5 @@ public class IncomeItem {
     public BigDecimal amount;
     public String frequency;       // hourly, weekly, bi-weekly, semi-monthly, monthly, annual
     public BigDecimal hoursPerWeek; // only needed for hourly
+    public History history;        // optional, for overtime, bonus, commission
 }

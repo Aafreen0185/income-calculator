@@ -1,0 +1,13 @@
+{
+  "name": "Sam",
+  "job": "Software Engineer",
+  "location": "Austin, TX",
+  "incomeItems": [
+    { "type": "base", "amount": 30000, "frequency": "annual" },
+    { "type": "commission", "history": { "priorYear": 5000, "recentYear": 4000 } }
+  ],
+  "debts": [
+    { "name": "Personal loan", "monthly": 1500 },
+    { "name": "Car loan", "monthly": 400 }
+  ]
+}

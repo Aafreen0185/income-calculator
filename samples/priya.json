@@ -1,0 +1,16 @@
+{
+  "name": "Priya",
+  "job": "Software Engineer",
+  "location": "Seattle, WA",
+  "incomeItems": [
+    { "type": "base", "amount": 120000, "frequency": "annual" },
+    { "type": "overtime", "history": { "priorYear": 12000, "recentYear": 9000 } },
+    { "type": "bonus", "history": { "priorYear": 10000, "recentYear": 14000 } },
+    { "type": "rental", "amount": 1200, "frequency": "monthly" }
+  ],
+  "debts": [
+    { "name": "Car loan", "monthly": 450 },
+    { "name": "Student loan", "monthly": 600 },
+    { "name": "Credit card", "monthly": 150 }
+  ]
+}

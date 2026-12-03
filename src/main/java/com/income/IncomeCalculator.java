@@ -24,4 +24,15 @@ public class IncomeCalculator {
         }
         return sum;
     }
+
+    // Annual base pay = valid "base" items, monthly x 12. Used for the benchmark check.
+    public static BigDecimal annualBase(List<ItemResult> results) {
+        BigDecimal sum = BigDecimal.ZERO.setScale(2);
+        for (ItemResult r : results) {
+            if (r.isValid() && r.item.type.trim().equalsIgnoreCase("base")) {
+                sum = sum.add(r.monthly);
+            }
+        }
+        return sum.multiply(BigDecimal.valueOf(12));
+    }
 }

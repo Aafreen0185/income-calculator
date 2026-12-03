@@ -7,4 +7,5 @@ public class Applicant {
     public String job;
     public String location;
     public List<IncomeItem> incomeItems;
+    public List<Debt> debts;
 }
