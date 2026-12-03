@@ -1,0 +1,12 @@
+{
+  "name": "Ravi",
+  "job": "Software Engineer",
+  "location": "Austin, TX",
+  "incomeItems": [
+    { "type": "base", "amount": 84000, "frequency": "annual" },
+    { "type": "overtime", "amount": 200, "frequency": "bi-weekly" },
+    { "type": "base", "amount": 25, "frequency": "hourly", "hoursPerWeek": 40 },
+    { "type": "bonus", "amount": -500, "frequency": "annual" },
+    { "type": "rental", "amount": 800, "frequency": "yearly" }
+  ]
+}
