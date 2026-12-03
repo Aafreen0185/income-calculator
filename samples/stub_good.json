@@ -1,0 +1,9 @@
+{
+  "name": "Priya Demo",
+  "job": "Software Engineer",
+  "location": "Seattle, WA",
+  "paystub": "samples/paystub_good.pdf",
+  "debts": [
+    { "name": "Car loan", "monthly": 450 }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Sam Demo",
+  "job": "Software Engineer",
+  "location": "Austin, TX",
+  "paystub": "samples/paystub_bad.pdf",
+  "debts": [
+    { "name": "Car loan", "monthly": 450 }
+  ]
+}

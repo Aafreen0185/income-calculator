@@ -8,4 +8,5 @@ public class Applicant {
     public String location;
     public List<IncomeItem> incomeItems;
     public List<Debt> debts;
+    public String paystub;   // optional path to a paystub PDF
 }

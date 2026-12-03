@@ -16,9 +16,9 @@ public class Main {
         String benchPath = args.length > 1 ? args[1] : "data/oews_benchmarks.csv";
 
         Applicant app = new Gson().fromJson(new FileReader(args[0]), Applicant.class);
-        List<IncomeItem> items = app.incomeItems != null ? app.incomeItems : new ArrayList<>();
+        List<String> stubFlags = new ArrayList<>(); List<IncomeItem> items = new ArrayList<>(app.incomeItems != null ? app.incomeItems : new ArrayList<IncomeItem>()); PaystubChecker.apply(app, items, stubFlags);
         List<ItemResult> results = IncomeCalculator.convertAll(items);
-        List<String> flags = new ArrayList<>();
+        List<String> flags = new ArrayList<>(stubFlags);
 
         System.out.println("Applicant: " + app.name + " | " + app.job + " | " + app.location);
         System.out.println();
